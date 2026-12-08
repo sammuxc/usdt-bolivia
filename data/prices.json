@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T00:08:21Z",
-  "displayDate": "lunes 7 de diciembre, 2026",
+  "lastUpdated": "2026-12-08T11:27:03Z",
+  "displayDate": "martes 8 de diciembre, 2026",
   "binance": {
     "buy": 12.07,
     "sell": 12.02,
@@ -28,11 +28,6 @@
     "referentialSell": 9.86
   },
   "history": [
-    {
-      "date": "2026-10-09",
-      "buy": 11.87,
-      "sell": 11.83
-    },
     {
       "date": "2026-10-10",
       "buy": 11.85,
@@ -325,6 +320,11 @@
     },
     {
       "date": "2026-12-07",
+      "buy": 12.07,
+      "sell": 12.02
+    },
+    {
+      "date": "2026-12-08",
       "buy": 12.07,
       "sell": 12.02
     }
