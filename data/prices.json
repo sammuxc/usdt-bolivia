@@ -1,23 +1,23 @@
 {
-  "lastUpdated": "2026-12-24T15:12:49Z",
+  "lastUpdated": "2026-12-24T20:55:50Z",
   "displayDate": "jueves 24 de diciembre, 2026",
   "binance": {
-    "buy": 11.79,
+    "buy": 11.8,
     "sell": 11.77,
     "available": true
   },
   "airtm": {
-    "buy": 11.74,
+    "buy": 11.75,
     "sell": 11.73,
     "available": true
   },
   "eldorado": {
-    "buy": 11.71,
+    "buy": 11.72,
     "sell": 11.7,
     "available": true
   },
   "takenos": {
-    "buy": 11.67,
+    "buy": 11.68,
     "sell": 11.66,
     "available": true
   },
@@ -325,7 +325,7 @@
     },
     {
       "date": "2026-12-24",
-      "buy": 11.79,
+      "buy": 11.8,
       "sell": 11.77
     }
   ]
